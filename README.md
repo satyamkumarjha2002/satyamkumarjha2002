@@ -6,7 +6,9 @@ Understand problems. Design systems. Build solutions.
 
 ## About me
 
-I build backend systems for enterprise procurement, with a focus on integrations, reporting, and the workflows that connect buyers and suppliers. I work with Java, Spring, SQL, and Google Cloud. I also build products and prototypes that put AI and automation to work in everyday workflows.
+I like figuring out how things work and learning by building things myself. Lately, I’ve been experimenting with ways to use AI for everyday problems, like helping a student decide what to practice next.
+
+Away from my desk, I enjoy riding and staying active. I’m also learning to play the flute.
 
 ## Selected projects
 
