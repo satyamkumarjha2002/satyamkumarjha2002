@@ -8,7 +8,6 @@ Understand problems. Design systems. Build solutions.
 
 I build products from the workflow and data model through the APIs and interface. My strongest area is backend engineering, especially when business rules, data, and external systems have to stay in sync. I pay attention to what happens when a request fails, gets retried, or runs alongside another one.
 
-I’ve built an ERP integration gateway from scratch and a BigQuery reporting layer that lets customers query their own data through Claude. When a production issue crosses systems, I trace it through application code, SQL, and integrations to find the cause.
 
 ## Selected projects
 
