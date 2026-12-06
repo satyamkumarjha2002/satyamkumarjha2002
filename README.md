@@ -1,34 +1,21 @@
-<h1 align="center">Hi <img style="height: 30px;" src="https://emojipedia-us.s3.amazonaws.com/source/microsoft-teams/337/waving-hand_1f44b.png" alt=""> I am Satyam Kumar Jha</h1>
-<h3 align="center">A Software Engineer</h3>
-<h3 align="center">
-Driven and detail-oriented Backend Developer with hands-on experience in building scalable systems, solving complex problems, and delivering reliable solutions. I’m passionate about creating efficient, well-structured backend architectures and continuously improving performance, reliability, and user experience. Always eager to learn, grow, and contribute to impactful projects that make a difference.
-</h3>
+# Satyam Kumar Jha
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=satyamkumarjha2002&label=Profile%20views&color=0e75b6&style=flat" alt="satyamkumarjha2002" /> 
-</p>
+**Software Engineer · Product Builder · Technology Explorer**
 
-- 🌱 Always learning and exploring new concepts  
-- 📫 Reach me at **sjha02859@gmail.com**  
-- 📄 Know more about me: [Resume](https://drive.google.com/drive/folders/1KabKWB4tu6NElJ2zGaF7ajvCgwHIlNAK)  
-- 🌐 Portfolio: [Satyam](https://satyamkumarjha2002.github.io/portfolio/)  
-- ⚡ Fun fact: **I think I’m funny!**
+Understand problems. Design systems. Build solutions.
 
-<h3 align="left">Connect with me:</h3>
-<p>
-<a href="https://www.linkedin.com/in/satyam-kumar-jha-29b354235/" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" height="50"/></a>
-<a href="https://twitter.com/SatyamK25680503" target="_blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/124/124021.png" alt="Twitter" height="50" /></a>
-<a href="https://www.hackerrank.com/fw17_0780?hr_r=1" target="_blank"><img align="center" src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/160_Hackerrank_logo_logos-512.png" alt="HackerRank" height="50" /></a>
-</p>
+## About me
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=satyamkumarjha2002&show_icons=true&locale=en&layout=compact" alt="Satyam Kumar Jha" />
-</p>
+I build backend systems for enterprise procurement, with a focus on integrations, reporting, and the workflows that connect buyers and suppliers. I work with Java, Spring, SQL, and Google Cloud. I also build products and prototypes that put AI and automation to work in everyday workflows.
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=satyamkumarjha2002&show_icons=true&locale=en" alt="Satyam Kumar Jha" />
-</p>
+## Selected projects
 
-<p align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkumarjha2002&" alt="Satyam Kumar Jha" />
-</p>
+- **[Help Desk Portal](https://github.com/satyamkumarjha2002/help_desk_portal)** — Support ticket and FAQ workflows built with Next.js and NestJS.
+- **[Full-Stack Blog Application](https://github.com/satyamkumarjha2002/BlogApplicationFullStack)** — A Spring Boot and MySQL backend for posts, comments, and reactions, with a JavaScript frontend.
+- **[Gemini Multi-Turn Chat](https://github.com/satyamkumarjha2002/gemini-multi-turn-chat)** — A Python CLI experiment that carries conversation history across Gemini API calls.
+
+## How I work
+
+I start with the problem, use evidence to make decisions, and favor simple designs I can verify and maintain.
+
+[LinkedIn](https://www.linkedin.com/in/satyam-kumar-jha-29b354235/) · [Portfolio](https://satyamkumarjha2002.github.io/portfolio/)
